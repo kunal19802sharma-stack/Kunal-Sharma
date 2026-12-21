@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Bliss",
+  "description": "Premium pink Cafe Business Management System with smart business calculator, income and expense tracking, order and customer records, menu catalog, inventory, dynamic UPI QR codes, payment gateway webhook architecture, settlements, reports, PDF/CSV exports, and secure PIN lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
